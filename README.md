@@ -1,6 +1,19 @@
 # svr-edge — Lightweight Speaker Verification for Edge Devices
 
+Knowledge distillation from SpeechBrain's ECAPA-TDNN (6.2 M params, ~24 MB)
+to a 0.157 M-parameter MicroTDNN student, post-training INT8 quantized to
+**0.17 MB**. Target platform: single-thread CPU / edge hardware.
 
+## Results headline
+
+| Model          | Params  | Size (MB) | EER       | RTF (CPU) |
+|----------------|---------|-----------|-----------|-----------|
+| Teacher ECAPA  | 6.2 M   | ~24       | 1.29 %    | ~0.011    |
+| Student FP32   | 0.157 M | 0.63      | 5.04 %    | 0.00043   |
+| **Student INT8** | 0.157 M | **0.17** | 7.39 % (3 s) | 0.0015 |
+
+EER measured on a 10,000-pair trial list synthesised from LibriSpeech
+test-clean.
 ## One-command reproduction
 
 Requires Python 3.11 (we use `pyenv install 3.11`) and ~8 GB free disk.

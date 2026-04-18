@@ -1,0 +1,29 @@
+# Paths
+train_manifest: data/manifests/train.csv
+trials_file:    data/manifests/trials.txt
+meta_csv:       data/manifests/vox1_meta.csv
+
+# Training (tuned for Mac, keeps total training ~8-15 hours)
+seed:        42
+batch_size:  12           # empirically: teacher ECAPA on CPU has a perf cliff at bs>=16 on this MBP
+chunk_sec:   3.0
+lr:          1.0e-3
+weight_decay: 2.0e-5
+epochs:      8
+eval_every:  2
+alpha:       1.0           # CE loss weight
+beta:        1.0           # KD loss weight
+
+# Features
+n_mels:      80
+hop_length:  160
+win_length:  400
+sample_rate: 16000
+
+# Model
+student_channels: 96
+emb_dim:          128
+
+# AAM-Softmax
+aam_margin: 0.2
+aam_scale:  30.0

@@ -1,0 +1,13 @@
+{
+  "model": "results/student_fp32.onnx",
+  "size_mb": 0.629,
+  "avg_latency_sec": 0.0013,
+  "std_latency_sec": 0.0,
+  "rtf": 0.0004,
+  "peak_rss_mb": 53.17,
+  "rss_delta_mb": 0.03,
+  "clip_sec": 3.0,
+  "n_runs": 100,
+  "threads": 1,
+  "provider": "CPUExecutionProvider"
+}

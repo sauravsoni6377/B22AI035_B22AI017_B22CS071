@@ -1,0 +1,13 @@
+{
+  "model": "results/student_int8.onnx",
+  "size_mb": 0.174,
+  "avg_latency_sec": 0.0045,
+  "std_latency_sec": 0.0001,
+  "rtf": 0.0015,
+  "peak_rss_mb": 52.49,
+  "rss_delta_mb": 0.16,
+  "clip_sec": 3.0,
+  "n_runs": 100,
+  "threads": 1,
+  "provider": "CPUExecutionProvider"
+}

@@ -1,0 +1,5 @@
+{
+  "best_eer": Infinity,
+  "epochs": 2,
+  "n_speakers": 10
+}
